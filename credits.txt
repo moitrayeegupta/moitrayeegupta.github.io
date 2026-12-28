@@ -1,4 +1,6 @@
-3D figure: adapted from Microsoft Rocketbox avatars Female_Adult_08 and Female_Adult_15, with Rocketbox animations.
+Avatar: Moitrayee Gupta, made with Avaturn (https://avaturn.me).
+
+Movements: adapted from the Microsoft Rocketbox animations.
 https://github.com/microsoft/Microsoft-Rocketbox
 
 MIT License. Copyright (c) Microsoft Corporation.
