@@ -46,7 +46,7 @@ header a[aria-current]{background:var(--sand);color:var(--ink)}
 <canvas id="view" role="img" aria-label="Moitrayee Gupta as a 3D avatar with long dark hair, glasses and a dark suit, in a sunlit lab"></canvas>
 <button id="bub" type="button"><span></span><small>Tap for more</small></button>
 <p id="wait">Opening the lab…</p>
-<header><div><nav aria-label="Main"><a href="#s0" aria-current="true">Home</a><a href="#s1">Research</a><a href="#s2">Publications</a><a href="#s3">Journey</a><a href="#s4">Socials</a><a href="#s5">Contact</a></nav></div></header>
+<header><div><nav aria-label="Main"><a href="#s0" aria-current="true">Home</a><a href="#s1">Research</a><a href="#s2">Publications</a><a href="#s3">Journey</a><a href="#s4">Socials</a><a href="#s5">Contact</a><a href="blog.html">Blog</a></nav></div></header>
 <main>
 <style>
 #s0{min-height:100svh;padding:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
@@ -103,6 +103,7 @@ h1{font-size:clamp(52px,8.2vw,116px);font-weight:800;letter-spacing:-.045em;line
   <p>Tap one and I’ll act it out.</p>
   <ul id="acts"><li><button type="button" aria-pressed="false"><b>Research</b><span>What I’m working on in the lab.</span></button></li><li><button type="button" aria-pressed="false"><b>Lifestyle</b><span>Vlogs from life beyond the lab.</span></button></li><li><button type="button" aria-pressed="false"><b>Talks</b><span>Sharing ideas on stage and online.</span></button></li><li><button type="button" aria-pressed="false"><b>Exploring</b><span>New places and things I discover.</span></button></li><li><button type="button" aria-pressed="false"><b>Networking</b><span>The people I meet along the way.</span></button></li></ul>
   <div id="social" class="row"></div>
+  <div id="more" class="row"><a class="btn" href="blog.html#blog">Read my blog</a><a class="btn" href="blog.html#gallery">See my gallery</a></div>
   <p id="sm">Or write to me: <a href="mailto:maitrayeegupta08@gmail.com">maitrayeegupta08@gmail.com</a></p>
 </div></section>
 <style>
@@ -139,6 +140,7 @@ footer{position:relative;z-index:2;max-width:1320px;margin:auto;padding:0 max(4v
 </div></section>
 </main>
 <style>
+#more{margin-top:12px}#more .btn{flex:1 1 150px;justify-content:center}
 #pin{display:none}
 @media(max-width:640px){
 :root{--stage:36svh;--pin:calc(56px + var(--stage) + 62px)}
@@ -188,7 +190,7 @@ for(const [n,u] of Object.entries(SOCIAL))if(/^https:\/\//.test(u)){const a=docu
 const det=all('#proj details');let pick=0;
 det.forEach((d,i)=>d.addEventListener('toggle',()=>{if(d.open){pick=i;det.forEach(x=>{if(x!==d)x.open=false})}}));
 const go=i=>(i?$('#s'+i+' .card'):$('#s0')).scrollIntoView({behavior:calm?'auto':'smooth',block:i&&innerWidth>640&&$('#s'+i+' .card').offsetHeight<innerHeight-60?'center':'start'});
-all('header a,#s0 a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();go(+a.hash.slice(2))}));
+all('header a[href^="#"],#s0 a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();go(+a.hash.slice(2))}));
 const blocks=[$('#s0'),...all('.card')];
 /* scroll position as a number: 0 home, 1 research, 2 work, 3 journey, 4 contact */
 const PHONE=matchMedia('(max-width:640px)'),pinH=()=>PHONE.matches?$('#pin').getBoundingClientRect().bottom:0;const where=()=>{const q0=pinH(),m=q0?q0+(innerHeight-q0)*.45:innerHeight*.55;let p=5;for(let i=0;i<6;i++){const r=blocks[i].getBoundingClientRect();if(m<r.top){const q=blocks[i-1]?.getBoundingClientRect().bottom??0;p=i-1+(m-q)/(r.top-q);break}if(m<=r.bottom){p=i;break}}return calm?Math.round(p):p};
@@ -379,6 +381,8 @@ const start=async()=>{
   ['Coffee break',(x,s)=>{x.fillStyle='#ecd3b4';x.fillRect(0,0,700,420);box_(x,0,300,700,120,0,'#8a5a3b');box_(x,60,50,170,190,8,'#fff4dc');box_(x,72,62,68,166,2,'#a9c4d6');box_(x,150,62,68,166,2,'#a9c4d6');x.strokeStyle='#d8432f';x.lineWidth=20;x.beginPath();x.arc(462,255,36,-1.4,1.4);x.stroke();box_(x,310,200,150,128,26,'#d8432f');x.fillStyle='#3a2114';x.beginPath();x.ellipse(385,204,66,11,0,0,7);x.fill();x.strokeStyle='#ffffffc0';x.lineWidth=9;x.lineCap='round';for(let k=0;k<3;k++){x.beginPath();for(let i=0;i<=14;i++){const y=180-i*8,X=345+k*40+Math.sin(i*.55-s*2.4+k)*9;i?x.lineTo(X,y):x.moveTo(X,y)}x.stroke()}}],
   ['A day in the lab',(x,s)=>{x.fillStyle='#26334c';x.fillRect(0,0,700,420);box_(x,0,330,700,90,0,'#b98a5a');box_(x,170,80,300,200,10,'#17191e');box_(x,182,92,276,176,4,'#0f1523');box_(x,300,280,40,50,0,'#17191e');for(let i=0;i<7;i++){const n=(i+Math.floor(s*2.2))%7;x.fillStyle=['#ecd3b4','#d8432f','#8fb2c4'][n%3];x.fillRect(200+(n%3)*18,108+i*22,(70+n*19)*(i===6?(s*2.2)%1:1),9)}const y=Math.sin(s*2)*6;box_(x,520,268+y,110,56,22,'#f4f1ec');box_(x,532,280+y,86,30,12,'#17191e');disc_(x,90,150,44,'#ffe6b8');x.strokeStyle='#ffe6b8';x.lineWidth=8;x.beginPath();x.moveTo(90,190);x.lineTo(90,330);x.stroke()}]];
  const vlogs=s=>{const x=vx,q=calm?.2:(s/6)%3,n=Math.floor(q),f=q%1;x.setTransform(1,0,0,1,0,0);x.clearRect(0,0,700,420);x.save();const z=1.02+f*.05;x.translate(350,210);x.scale(z,z);x.translate(-350,-210);CLIPS[n][1](x,s);x.restore();const g=x.createLinearGradient(0,250,0,420);g.addColorStop(0,'#17191e00');g.addColorStop(1,'#17191ee8');x.fillStyle=g;x.fillRect(0,250,700,170);label(x,CLIPS[n][0],34,364,'700 40px');x.fillStyle='#ffffff60';x.fillRect(34,388,632,7);x.fillStyle='#ff4a35';x.fillRect(34,388,632*f,7);box_(x,28,26,226,58,29,'#d8432f');x.fillStyle='#fff';x.beginPath();x.moveTo(54,41);x.lineTo(54,69);x.lineTo(78,55);x.fill();label(x,'My vlogs',92,68,'700 33px');if(!calm&&f<.07){x.fillStyle=`rgba(23,25,30,${1-f/.07})`;x.fillRect(0,0,700,420)}vt.needsUpdate=true};vlogs(0);
+ /* sign over the bookshelf: tapping it, or the shelf, opens the blog and gallery */
+ const sgT=canvas(560,150,x=>{x.fillStyle='#fffaf2';rr(x,6,6,548,138,26);x.fill();x.strokeStyle='#17191e';x.lineWidth=6;x.stroke();x.font='700 54px '+F;x.fillStyle='#17191e';x.textAlign='center';x.fillText('Blog & gallery',280,94)}),shelfB=new T.Box3(new T.Vector3(19.55,0,-3.98),new T.Vector3(20.85,2.75,-3.55));flat(sgT,sgT,1.12,.3,20.2,2.45,-3.94);
  const icons=(p,s)=>{const v=st(3.55,3.95,p)*(1-st(4.1,4.5,p));rise.forEach((o,i)=>{const u=calm?(i+.5)/rise.length:(s*.16+i/rise.length)%1;o.visible=v>.01;o.material.opacity=v*Math.min(1,u*7)*(1-Math.pow(u,3));o.position.set(24.93-u*.95+Math.sin(u*7+i*2.3)*.13,1.62+u*1.75,-1.2-u*1.1+Math.cos(i*1.9)*.1);o.scale.setScalar((.085+.05*((i*7)%5)/5)*Math.min(1,u*6+.2))});if(v>.01||Math.abs(p-4)<.95){reels(s);vlogs(s)}};
 
  /* route through the lab, one stretch per section */
@@ -388,7 +392,7 @@ const start=async()=>{
  let w=0,h=0,cur=where(),d=dist(cur),vel=0,dir=1,yaw=FACE[Math.round(cur)],t0=0,spin=0,sv=0,down=null,mx=0,my=0,sx=0,sy=0,waveT=calm?0:5.4,shown=0,wt=1,vrk=0,lastV=0;
  const size=()=>{w=innerWidth;h=w<=640?cv.clientHeight:innerHeight;R.setSize(w,h,false);const q=small?.4:.5;mirror.setSize(Math.round(w*q),Math.round(h*q));R.getDrawingBufferSize(fu.res.value);cam.aspect=w/h};size();addEventListener('resize',size);
  cv.onpointerdown=e=>{down=e.clientX};addEventListener('pointermove',e=>{mx=e.clientX/w*2-1;my=e.clientY/innerHeight*2-1;if(down!==null){sv=-(e.clientX-down)*.0016;down=e.clientX;spin+=sv}});for(const n of['pointerup','pointercancel'])addEventListener(n,()=>{down=null});
- const ray=new T.Raycaster();cv.onclick=e=>{if(Math.abs(sv)>.002)return;ray.setFromCamera({x:e.clientX/w*2-1,y:1-(e.clientY-cv.getBoundingClientRect().top)/h*2},cam);const q=me.position,b=new T.Box3(new T.Vector3(q.x-.35,0,q.z-.35),new T.Vector3(q.x+.35,1.8,q.z+.35));if(ray.ray.intersectsBox(b)&&Math.round(cur)===5)say();else if(ray.ray.intersectsBox(b))waveT=calm?0:5.4;else if(ray.intersectObject(vlog).length&&Math.abs(cur-4)<.4)window.open('https://www.youtube.com/@moodBuffer','_blank','noopener');else if(ray.intersectObject(scr).length){const n=(pick+1)%det.length;det[n].open=true}};
+ const ray=new T.Raycaster();cv.onclick=e=>{if(Math.abs(sv)>.002)return;ray.setFromCamera({x:e.clientX/w*2-1,y:1-(e.clientY-cv.getBoundingClientRect().top)/h*2},cam);const q=me.position,b=new T.Box3(new T.Vector3(q.x-.35,0,q.z-.35),new T.Vector3(q.x+.35,1.8,q.z+.35));if(ray.ray.intersectsBox(b)&&Math.round(cur)===5)say();else if(ray.ray.intersectsBox(b))waveT=calm?0:5.4;else if(ray.ray.intersectsBox(shelfB)&&cur>2.5&&cur<4.5)location.href='blog.html';else if(ray.intersectObject(vlog).length&&Math.abs(cur-4)<.4)window.open('https://www.youtube.com/@moodBuffer','_blank','noopener');else if(ray.intersectObject(scr).length){const n=(pick+1)%det.length;det[n].open=true}};
  /* her speech bubble: what she says at each stop. Edit the words here */
  const LINES=[
   ['Hi, I’m Moitrayee! Come in, I’ll show you around.','Scroll down and I’ll walk with you.','I work on VR, 3D vision and language models.'],

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blog and gallery | Moitrayee Gupta</title>
+<meta name="description" content="Blog posts and photos by Moitrayee Gupta, research scholar at IIT Guwahati.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;700;800&family=Kalam:wght@400&display=swap">
+<style>
+:root{color-scheme:light;--ink:#17191e;--sand:#ecd3b4;--paper:#fffaf2;--hot:#d8432f;--deep:#b03423;--navy:#1d2939}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.05;letter-spacing:-.03em;text-wrap:balance;font-weight:800}p{margin:0}a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+.wrap{max-width:1240px;margin:auto;padding-inline:max(4vw,16px)}
+.note{font:400 21px/1.2 Kalam,cursive;color:var(--deep)}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--ink);color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:60px}
+header a{text-decoration:none;font-weight:600;display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:99px}
+header a:first-child{padding-left:0}header nav{display:flex}header nav a:hover{background:#fff2}
+@media(max-width:420px){header a{padding:0 9px;font-size:15px}}
+</style>
+<header><div class="wrap"><a href="index.html">← My lab</a><nav aria-label="Page"><a href="#blog">Blog</a><a href="#gallery">Gallery</a></nav></div></header>
+<main>
+<style>
+#hero{background:var(--sand);overflow:hidden}
+#hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center;gap:4vw;padding-right:0;margin-right:max(0px,calc(50vw - 620px))}
+#hero h1{font-size:clamp(42px,6vw,82px);margin:10px 0 18px}#hero p{max-width:26em}#hero img{display:block;width:100%;height:clamp(300px,46vw,560px);object-fit:cover;object-position:35% 60%}
+@media(max-width:760px){#hero .wrap{display:block;padding-inline:0}#hero .t{padding:30px 16px 26px}#hero img{height:62vw}}
+</style>
+<section id="hero"><div class="wrap"><div class="t"><p class="note">outside the papers</p><h1>Blog and gallery</h1><p>Research explained simply, PhD life, and what I see along the way.</p></div><img src="blog-hero.jpg" alt="Moitrayee's avatar taking a photo beside a bookshelf in her 3D lab"></div></section>
+<style>
+#blog,#gallery{padding-block:clamp(44px,7vw,88px)}h2{font-size:clamp(32px,4.4vw,54px);margin-bottom:28px}
+#posts a{display:grid;grid-template-columns:150px minmax(0,1fr);gap:6px 28px;padding:24px 0;border-top:2px solid var(--ink);text-decoration:none}
+#posts a:last-child{border-bottom:2px solid var(--ink)}#posts time{color:var(--deep);font-weight:700}#posts h3{font-size:clamp(23px,2.6vw,32px);line-height:1.15}#posts a:hover h3{text-decoration:underline;text-underline-offset:4px}#posts p{grid-column:2;color:#4d483f;max-width:62ch}
+@media(max-width:640px){#posts a{display:block}#posts h3{margin:4px 0 8px}}
+.soon{font:400 24px/1.4 Kalam,cursive;color:#4d483f}
+#post{max-width:70ch;padding-block:44px 80px;margin:auto;padding-inline:16px}#post h1{font-size:clamp(34px,5vw,56px);margin:14px 0 26px}#post .b>*{margin:0 0 1.1em}#post .b h2{font-size:28px;margin:1.6em 0 .6em}#post img{max-width:100%;border-radius:6px;display:block}#post li{margin-bottom:.4em}.back{font-weight:700}
+</style>
+<section id="blog" class="wrap"><h2>Blog</h2><div id="posts"><p class="soon">The first post is on its way.</p></div></section>
+<style>
+#gallery{background:var(--navy);color:#fff}#pics{columns:3 280px;column-gap:16px}
+#pics button{display:block;width:100%;margin:0 0 16px;padding:0;border:0;background:none;color:#fff;text-align:left;break-inside:avoid}#pics img{display:block;width:100%;border-radius:4px;background:#ffffff14}#pics span{display:block;padding:8px 2px 4px;font:400 18px/1.3 Kalam,cursive}#gallery .soon{color:var(--sand)}
+dialog{border:0;padding:0;background:none;color:#fff;max-width:96vw;max-height:96dvh;text-align:center}dialog::backdrop{background:#0c0f15ee}dialog img{max-width:94vw;max-height:78dvh;border-radius:4px}dialog div{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;margin-top:8px}dialog p{width:100%;font:400 20px/1.3 Kalam,cursive}dialog button{min-height:46px;padding:0 20px;border:1.5px solid #fff;border-radius:99px;background:none;font-weight:600;color:#fff}
+</style>
+<section id="gallery"><div class="wrap"><h2>Gallery</h2><div id="pics"><p class="soon">The first photos are on their way.</p></div></div></section>
+<article id="post" hidden></article>
+</main>
+<style>footer{background:var(--ink);color:#fff;font-size:15px}footer .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between;padding-block:26px}</style>
+<footer><div class="wrap"><span>© 2026 Moitrayee Gupta</span><span>Guwahati, India</span></div></footer>
+<dialog id="big" aria-label="Photo"><img alt=""><div><p></p><button id="prev" type="button">Previous</button><button id="shut" type="button">Close</button><button id="next" type="button">Next</button></div></dialog>
+<script>
+{
+/* How it works: upload files to the main folder of the GitHub repository and they appear here.
+   blog-2026-12-28-my-title.txt      first line = title, then the text
+   photo-2026-12-28-my-caption.jpg   the words after the date = caption */
+const REPO='moitrayeegupta/moitrayeegupta.github.io';
+const $=q=>document.querySelector(q),esc=t=>t.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const day=d=>new Date(d+'T12:00').toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'});
+const words=t=>{const w=t.replace(/[-_]+/g,' ').trim();return w&&w[0].toUpperCase()+w.slice(1)};
+const get=async f=>{for(const u of[encodeURIComponent(f.name),f.download_url]){try{const r=await fetch(u);if(r.ok)return await r.text()}catch{}}return''};
+const files=async()=>{try{const c=JSON.parse(sessionStorage.files);if(Date.now()-c.t<120000)return c.f}catch{}
+  const r=await fetch(`https://api.github.com/repos/${REPO}/contents/`);if(!r.ok)throw r.status;const f=(await r.json()).filter(x=>x.type==='file'&&/^(blog|photo)-/i.test(x.name)).map(({name,download_url})=>({name,download_url}));try{sessionStorage.files=JSON.stringify({t:Date.now(),f})}catch{}return f};
+const inline=t=>esc(t).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g,'<a href="$2">$1</a>').replace(/(^|[\s(])(https:\/\/[^\s<)]+)/g,'$1<a href="$2">$2</a>');
+const body=t=>t.split(/\n\s*\n/).map(b=>b.trim()).filter(Boolean).map(b=>/^#+\s/.test(b)?`<h2>${inline(b.replace(/^#+\s/,''))}</h2>`:/^photo-\S.*\.(jpe?g|png|webp|gif)$/i.test(b)?`<img src="${encodeURIComponent(b)}" alt="">`:/^[-*]\s/.test(b)?`<ul>${b.split('\n').map(l=>`<li>${inline(l.replace(/^[-*]\s/,''))}</li>`).join('')}</ul>`:`<p>${inline(b).replace(/\n/g,'<br>')}</p>`).join('');
+let posts=[],pics=[],at=0;
+const route=()=>{const p=posts.find(p=>'#'+p.id===decodeURIComponent(location.hash)),a=$('#post');for(const q of['#hero','#blog','#gallery'])$(q).hidden=!!p;a.hidden=!p;if(p){a.innerHTML=`<a class="back" href="#blog">← All posts</a><h1></h1><p class="note"></p><br><div class="b">${body(p.text)}</div>`;a.querySelector('h1').textContent=p.title;a.querySelector('.note').textContent=day(p.date);scrollTo({top:0,behavior:'instant'})}else if(location.hash.length>1)$(location.hash==='#gallery'?'#gallery':'#blog').scrollIntoView()};
+const show=i=>{at=(i+pics.length)%pics.length;const p=pics[at];$('#big img').src=p.src;$('#big img').alt=p.cap||'Photo';$('#big p').textContent=p.cap;if(!$('#big').open)$('#big').showModal()};
+$('#prev').onclick=()=>show(at-1);$('#next').onclick=()=>show(at+1);$('#shut').onclick=()=>$('#big').close();$('#big').onclick=e=>{if(e.target===$('#big'))$('#big').close()};$('#big').onkeydown=e=>{if(e.key==='ArrowLeft')show(at-1);if(e.key==='ArrowRight')show(at+1)};
+addEventListener('hashchange',route);
+(async()=>{let f=[];try{f=await files()}catch(e){console.warn('Could not list the files',e)}
+  const cut=n=>n.match(/^(blog|photo)-(\d{4}-\d\d-\d\d)[- ]?(.*)\.([a-z]+)$/i),newest=(a,b)=>b.date.localeCompare(a.date)||a.name.localeCompare(b.name);
+  pics=f.map(x=>({m:cut(x.name),name:x.name})).filter(x=>x.m&&x.m[1].toLowerCase()==='photo'&&/^(jpe?g|png|webp|gif)$/i.test(x.m[4])).map(({m,name})=>({name,date:m[2],cap:words(m[3]),src:encodeURIComponent(name)})).sort(newest);
+  if(pics.length){$('#pics').innerHTML=pics.map((p,i)=>`<button type="button" data-i="${i}"><img loading="lazy" src="${p.src}" alt="${esc(p.cap||'Photo')}">${p.cap?`<span>${esc(p.cap)}</span>`:''}</button>`).join('');$('#pics').onclick=e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)}}
+  const b=f.map(x=>({x,m:cut(x.name)})).filter(o=>o.m&&o.m[1].toLowerCase()==='blog'&&o.m[4].toLowerCase()==='txt');
+  posts=(await Promise.all(b.map(async({x,m})=>{const t=(await get(x)).replace(/\r/g,'').trim(),i=t.indexOf('\n');return{id:'post-'+m[2]+'-'+m[3],name:x.name,date:m[2],title:(i<0?t:t.slice(0,i)).replace(/^#+\s*/,'')||words(m[3]),text:i<0?'':t.slice(i+1)}}))).sort(newest);
+  if(posts.length)$('#posts').innerHTML=posts.map(p=>{const s=p.text.replace(/^(#+\s.*|photo-\S+\.\w+)$/gm,'').replace(/^[-*]\s/gm,'').replace(/[*#]/g,'').replace(/\s+/g,' ').trim();return`<a href="#${encodeURIComponent(p.id)}"><time datetime="${p.date}">${day(p.date)}</time><h3>${esc(p.title)}</h3><p>${esc(s.length>170?s.slice(0,170).replace(/\s\S*$/,'')+'…':s)}</p></a>`}).join('');
+  route()})();
+}
+</script>
+</body>
+</html>
