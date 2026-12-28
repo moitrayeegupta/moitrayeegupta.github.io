@@ -5,7 +5,7 @@
 <title>Moitrayee Gupta</title>
 <meta name="claude:search" content="The personal research website of Moitrayee Gupta, a research scholar at IIT Guwahati working on immersive VR classrooms, multilingual language models and 3D vision. A realistic 3D researcher walks through a sunlit lab: an animated research screen, a chair scanned into a point cloud for her paper, framed milestones, a socials corner with moving posters, and a desk at night. Also an academic homepage or interactive portfolio.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;700;800&family=Noto+Sans+Bengali:wght@700&family=Noto+Sans+Devanagari:wght@700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;700;800&family=Kalam:wght@400&family=Noto+Sans+Bengali:wght@700&family=Noto+Sans+Devanagari:wght@700&display=swap">
 <style>
 :root{color-scheme:light;--ink:#17191e;--sand:#ecd3b4;--hot:#d8432f;--navy:#1d2939}
 *{box-sizing:border-box;min-width:0}
@@ -42,6 +42,7 @@ header a{padding:0 14px;line-height:44px;font-weight:600;text-decoration:none;bo
 header a[aria-current]{background:var(--sand);color:var(--ink)}
 @media(max-width:640px){header nav{width:100%;justify-content:space-between}header nav{overflow-x:auto;scrollbar-width:none;justify-content:flex-start!important}header a{padding:0 12px;font-size:14px;flex:none}}
 </style>
+<div id="pin" aria-hidden="true"></div>
 <canvas id="view" role="img" aria-label="Moitrayee Gupta as a 3D avatar with long dark hair, glasses and a dark suit, in a sunlit lab"></canvas>
 <button id="bub" type="button"><span></span><small>Tap for more</small></button>
 <p id="wait">Opening the lab…</p>
@@ -56,7 +57,7 @@ h1{font-size:clamp(52px,8.2vw,116px);font-weight:800;letter-spacing:-.045em;line
 @media(max-width:640px){#s0{justify-content:flex-start;padding-top:86px}h1{margin-bottom:14px}#s0 p{width:100%;margin-bottom:16px}#s0 small{display:none}#inst{margin-top:12px;gap:6px;font-size:12px;width:100%;flex-wrap:nowrap}#inst li{flex:1 1 auto}#inst a{gap:6px;padding:6px 8px;min-height:50px}#inst b{font-size:13px}#inst img{height:28px;max-width:32px}#proj summary{font-size:18px;line-height:1.25}#s0 .row{gap:8px}#s0 .btn{padding:0 15px;font-size:15px}}
 </style>
 <section id="s0">
-  <h1>Moitrayee<br>Gupta</h1>
+<p class="note">hello, welcome to my lab</p>  <h1>Moitrayee<br>Gupta</h1>
   <p>Research scholar at IIT Guwahati, making online learning immersive with VR, 3D vision and language models.</p>
   <div class="row"><a class="btn on" href="#s1">See my research</a><a class="btn" href="#s5">Contact me</a></div>
   <!-- logos: upload the official files to this folder as logo-ucc.png, logo-iitg.png and logo-iitkgp.png and they appear here -->
@@ -68,7 +69,7 @@ h1{font-size:clamp(52px,8.2vw,116px);font-weight:800;letter-spacing:-.045em;line
   <small>Scroll to walk through my lab with me. Drag to look around.</small>
 </section>
 <section id="s1"><div class="card">
-  <h2>Classrooms you can step into</h2>
+<p class="note">what I’m building</p>  <h2>Classrooms you can step into</h2>
   <p>My PhD is the <a href="https://www.iitg.ac.in/cseweb/uccn/project_detail.php?id=24">Immersive Learning System</a> at the <a href="https://www.iitg.ac.in/cseweb/uccn/">User Centric Computing Lab</a>, IIT Guwahati. It aims to make online learning more engaging, interactive and built around the learner. Guided by Prof. Samit Bhattacharya and Dr. Suresh Sundaram.</p>
   <div id="proj"></div>
 </div></section>
@@ -83,7 +84,7 @@ h1{font-size:clamp(52px,8.2vw,116px);font-weight:800;letter-spacing:-.045em;line
 #nums b{display:block;font:800 clamp(30px,3.2vw,44px)/1.1 "Schibsted Grotesk",sans-serif;letter-spacing:-.03em}
 </style>
 <section id="s2"><div class="card">
-  <h2>Publications</h2>
+<p class="note">what I’ve published</p>  <h2>Publications</h2>
   <article><p class="st">Accepted, VISAPP 2027</p>
   <h3>CHAYAN: A Multi-Cue Based Training-Free Lightweight Frame Selection Method for Efficient Structure-from-Motion</h3>
   <p class="by"><b>Gupta, M.</b>, Lashkari, N., Bhattacharya, S. and Sundaram, S.</p>
@@ -92,15 +93,15 @@ h1{font-size:clamp(52px,8.2vw,116px);font-weight:800;letter-spacing:-.045em;line
   <p class="by">22nd International Conference on Computer Vision Theory and Applications. <a href="https://www.iitg.ac.in/cseweb/uccn/publications.php">See it on the lab’s list</a></p></article>
 </div></section>
 <style>#path li{display:grid;grid-template-columns:64px 1fr;gap:14px;padding:16px 0;border-top:1px solid #17191e33}#path b{color:var(--hot);font-size:18px;line-height:1.35}</style>
-<section id="s3"><div class="card"><h2>The climb so far</h2><ol id="path"></ol></div></section>
+<section id="s3"><div class="card"><p class="note">how I got here</p><h2>The climb so far</h2><ol id="path"></ol></div></section>
 <style>
-#s4 ul{margin-bottom:24px}#s4 .card>p:first-of-type{margin:-8px 0 14px}#acts li{border-top:1px solid #17191e33}#acts button{display:grid;grid-template-columns:118px 1fr;gap:14px;align-items:baseline;width:100%;min-height:50px;padding:12px 10px;border:0;background:none;text-align:left;border-radius:4px}#acts b{font-size:19px}#acts span{color:#5d564c}#acts button:hover{background:#17191e0d}#acts button[aria-pressed=true]{background:var(--ink);color:#fff}#acts button[aria-pressed=true] span{color:#ecd3b4}
+#s4 ul{margin-bottom:24px}#s4 .card>h2+p{margin:-8px 0 14px}#acts li{border-top:1px solid #17191e33}#acts button{display:grid;grid-template-columns:118px 1fr;gap:14px;align-items:baseline;width:100%;min-height:50px;padding:12px 10px;border:0;background:none;text-align:left;border-radius:4px}#acts b{font-size:19px}#acts span{color:#5d564c}#acts button:hover{background:#17191e0d}#acts button[aria-pressed=true]{background:var(--ink);color:#fff}#acts button[aria-pressed=true] span{color:#ecd3b4}
 #sm{margin-top:20px;padding-top:16px;border-top:1px solid #17191e33}#sm a{font-weight:700;overflow-wrap:anywhere}
 #social .btn{flex:1 1 150px;flex-direction:column;align-items:flex-start;justify-content:center;min-height:74px;font-size:19px;line-height:1.25;background:var(--ink);color:#fff}#social .btn+.btn{background:var(--hot);border-color:var(--hot)}#social small{font-size:13px;font-weight:600;overflow-wrap:anywhere}#social .btn:hover{filter:brightness(1.15)}
 </style>
-<section id="s4"><div class="card"><h2>Off the page, on camera</h2>
+<section id="s4"><div class="card"><p class="note">outside the papers</p><h2>Off the page, on camera</h2>
   <p>Tap one and I’ll act it out.</p>
-  <ul id="acts"><li><button type="button" aria-pressed="false"><b>Research</b><span>What I’m working on in the lab.</span></button></li><li><button type="button" aria-pressed="false"><b>Lifestyle</b><span>Everyday life beyond the lab.</span></button></li><li><button type="button" aria-pressed="false"><b>Talks</b><span>Sharing ideas on stage and online.</span></button></li><li><button type="button" aria-pressed="false"><b>Exploring</b><span>New places and things I discover.</span></button></li><li><button type="button" aria-pressed="false"><b>Networking</b><span>The people I meet along the way.</span></button></li></ul>
+  <ul id="acts"><li><button type="button" aria-pressed="false"><b>Research</b><span>What I’m working on in the lab.</span></button></li><li><button type="button" aria-pressed="false"><b>Lifestyle</b><span>Vlogs from life beyond the lab.</span></button></li><li><button type="button" aria-pressed="false"><b>Talks</b><span>Sharing ideas on stage and online.</span></button></li><li><button type="button" aria-pressed="false"><b>Exploring</b><span>New places and things I discover.</span></button></li><li><button type="button" aria-pressed="false"><b>Networking</b><span>The people I meet along the way.</span></button></li></ul>
   <div id="social" class="row"></div>
   <p id="sm">Or write to me: <a href="mailto:maitrayeegupta08@gmail.com">maitrayeegupta08@gmail.com</a></p>
 </div></section>
@@ -117,20 +118,45 @@ footer{position:relative;z-index:2;max-width:1320px;margin:auto;padding:0 max(4v
 #s5 .hi{font-size:17px;font-weight:600;color:var(--sand);margin-bottom:10px}#s5 h2{margin-bottom:18px}#s5 p{font-size:18px;margin-bottom:20px}
 #s5 #mail{margin:0;font-size:clamp(21px,2.1vw,28px)}#s5 .row{gap:14px 18px}#s5 .pill{gap:10px;margin-top:22px;padding-top:22px;border-top:1px solid #fff3}
 #s5 .btn{border-radius:99px;padding:0 20px;min-height:46px}#s5 .pill .btn{background:none;color:#fff;border-color:#ffffffb0}#s5 .pill .btn:hover{background:#fff;color:var(--navy)}
-#bub{position:fixed;left:0;top:0;z-index:2;width:210px;padding:13px 16px;border:2px solid #fff;border-radius:16px;background:var(--navy);color:#fff;font-size:15px;line-height:1.4;font-weight:500;text-align:left;visibility:hidden;opacity:0}
-#bub small{display:block;margin-top:5px;color:var(--sand);font-size:13px}
-#bub:after{content:"";position:absolute;left:-9px;top:50%;width:14px;height:14px;margin-top:-7px;background:var(--navy);border:solid #fff;border-width:0 0 2px 2px;transform:rotate(45deg)}
-@media(max-width:1100px){#bub{width:170px;font-size:14px;padding:10px 13px}}
-@media(max-width:640px){#s5{padding-top:60svh;padding-bottom:20px}#s5 .card{scroll-margin-top:60svh}#s5 #mail{font-size:clamp(16px,5.2vw,21px)}#bub{width:230px;font-size:14px;z-index:1}#bub:after{left:50%;top:auto;bottom:-9px;margin:0 0 0 -7px;border-width:0 2px 2px 0}}
+#bub{--b:#fffaf2;--l:#17191e;position:fixed;left:0;top:0;z-index:2;width:max-content;max-width:236px;padding:12px 16px 10px;border:2px solid var(--l);border-radius:18px;background:var(--b);color:var(--l);font:400 17px/1.35 Kalam,"Comic Sans MS",cursive;text-align:left;box-shadow:5px 5px 0 var(--l);visibility:hidden;opacity:0}
+#bub:is([data-n="1"],[data-n="2"],[data-n="3"]){max-width:310px}#bub[data-n="5"]{--b:#1d2939;--l:#fff}
+#bub span{display:block}#bub small{display:block;margin-top:3px;font-size:13.5px;color:#b03423}#bub[data-n="5"] small{color:var(--sand)}
+#bub:after{content:"";position:absolute;width:14px;height:14px;background:var(--b);border:solid var(--l);transform:rotate(45deg)}
+#bub[data-side=right]:after{left:-9px;top:50%;margin-top:-7px;border-width:0 0 2px 2px}
+#bub[data-side=up]:after{left:var(--tx);bottom:-9px;margin-left:-7px;border-width:0 2px 2px 0}
+#bub[data-side=up]:before{content:"";position:absolute;left:var(--tx);top:calc(100% + 9px);height:var(--st);border-left:2px dashed var(--l)}
+.note{font:400 21px/1.2 Kalam,"Comic Sans MS",cursive!important;color:#b03423;margin:0 0 8px!important;letter-spacing:0}#s5 .note{color:var(--sand)}
+.card{scroll-margin-top:24px}@media(max-width:1200px){.card{scroll-margin-top:76px}}@media(max-width:640px){.card{scroll-margin-top:54svh}}.card h2{font-size:clamp(35px,4.2vw,56px);font-weight:800;letter-spacing:-.035em;line-height:1}.btn{border-radius:99px}
+@media(max-width:1100px){#bub{max-width:190px;font-size:15.5px;padding:10px 13px 8px}}
+@media(max-width:640px){#s5{padding-top:60svh;padding-bottom:20px}#s5 .card{scroll-margin-top:60svh}#s5 #mail{font-size:clamp(16px,5.2vw,21px)}#bub{max-width:270px;font-size:15px;z-index:1;padding:8px 12px 6px;box-shadow:4px 4px 0 var(--l)}#bub[data-n="0"]{max-width:124px;font-size:14.5px;padding:8px 10px 6px}#bub small{font-size:12.5px;margin-top:0}.note{font-size:19px!important}}
 </style>
 <section id="s5"><div class="card">
-  <p class="hi">Thanks for visiting my lab</p>
+  <p class="note">the last stop</p>
   <h2>Let’s build better ways to learn.</h2>
   <p>Working on 3D vision, XR or language models? I’d like to hear about it.</p>
   <div class="row"><a id="mail" href="mailto:maitrayeegupta08@gmail.com">maitrayeegupta08@gmail.com</a><button class="btn" id="copy" type="button">Copy email</button></div>
   <div class="row pill"><a class="btn" href="https://www.linkedin.com/in/maitrayee-gupta-921451197/">LinkedIn</a><a class="btn" href="https://www.instagram.com/millennial_at_research">Instagram</a><a class="btn" href="https://www.youtube.com/@moodBuffer">YouTube</a><a class="btn" id="cv" href="resume.pdf" hidden style="display:none">Résumé</a></div>
 </div></section>
 </main>
+<style>
+#pin{display:none}
+@media(max-width:640px){
+:root{--stage:36svh;--pin:calc(56px + var(--stage) + 62px)}
+header{background:var(--ink)}header>div{padding:4px 8px;height:56px}header nav{border-radius:0;padding:2px 0}
+#pin{display:block;position:fixed;inset:0 0 auto;height:var(--pin);z-index:3;background:#fffaf2;border-bottom:2px solid var(--ink)}
+#view{z-index:3;inset:56px 0 auto;height:var(--stage)}
+#bub,#bub[data-n]{z-index:3;left:0;right:0;top:calc(56px + var(--stage));width:auto;max-width:none;height:60px;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:4px 16px;border:0;border-radius:0;box-shadow:none;background:#fffaf2;color:var(--ink);font-size:16px;line-height:1.25}
+#bub small,#bub[data-n] small{flex:none;max-width:6.2em;text-align:right;font-size:13px;line-height:1.15;color:#b03423}
+#bub:before{display:none}#bub:after,#bub[data-side]:after{left:var(--tx,50%);top:-8px;bottom:auto;margin:0 0 0 -7px;border:0;background:#fffaf2}
+.card,#s5 .card{scroll-margin-top:calc(var(--pin) + 14px)}
+section,#s5{padding:9svh 0}
+#s0{min-height:0;padding:calc(var(--pin) + 22px) 0 5svh}
+#inst{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}#inst a{flex-direction:column;height:100%;gap:5px;padding:9px 4px 8px;text-align:center;font-size:12px;line-height:1.2}#inst b{font-size:min(14px,3.5vw);line-height:1.2}#inst img{height:38px;max-width:none}
+#s5{padding-bottom:28px}
+#wait{z-index:4;top:calc(56px + var(--stage)*.5);bottom:auto;left:0;right:0;text-align:center}
+.no3d{--stage:0px;--pin:56px}.no3d #pin,.no3d #view,.no3d #bub{display:none}.no3d #wait{position:static;padding:72px 16px 0;margin-bottom:-40px}
+}
+</style>
 <style>
 footer{max-width:none;margin:0;padding:0 max(4vw,16px);background:var(--ink);color:#fff;font-size:15px;text-shadow:none;display:block;border-top:1px solid #ffffff2e;pointer-events:auto}
 footer div{max-width:1320px;margin:auto;padding:26px 0;display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between}
@@ -161,22 +187,22 @@ $('#copy').onclick=async()=>{const b=$('#copy');try{await navigator.clipboard.wr
 for(const [n,u] of Object.entries(SOCIAL))if(/^https:\/\//.test(u)){const a=document.createElement('a');a.href=u;a.className='btn';a.textContent=n;const h=document.createElement('small');h.textContent='@'+u.split('/').pop().replace('@','');a.append(h);$('#social').append(a)}
 const det=all('#proj details');let pick=0;
 det.forEach((d,i)=>d.addEventListener('toggle',()=>{if(d.open){pick=i;det.forEach(x=>{if(x!==d)x.open=false})}}));
-const go=i=>(i?$('#s'+i+' .card'):$('#s0')).scrollIntoView({behavior:calm?'auto':'smooth',block:i&&innerWidth>640?'center':'start'});
+const go=i=>(i?$('#s'+i+' .card'):$('#s0')).scrollIntoView({behavior:calm?'auto':'smooth',block:i&&innerWidth>640&&$('#s'+i+' .card').offsetHeight<innerHeight-60?'center':'start'});
 all('header a,#s0 a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();go(+a.hash.slice(2))}));
 const blocks=[$('#s0'),...all('.card')];
 /* scroll position as a number: 0 home, 1 research, 2 work, 3 journey, 4 contact */
-const where=()=>{const m=innerHeight*.55;let p=5;for(let i=0;i<6;i++){const r=blocks[i].getBoundingClientRect();if(m<r.top){const q=blocks[i-1]?.getBoundingClientRect().bottom??0;p=i-1+(m-q)/(r.top-q);break}if(m<=r.bottom){p=i;break}}return calm?Math.round(p):p};
+const PHONE=matchMedia('(max-width:640px)'),pinH=()=>PHONE.matches?$('#pin').getBoundingClientRect().bottom:0;const where=()=>{const q0=pinH(),m=q0?q0+(innerHeight-q0)*.45:innerHeight*.55;let p=5;for(let i=0;i<6;i++){const r=blocks[i].getBoundingClientRect();if(m<r.top){const q=blocks[i-1]?.getBoundingClientRect().bottom??0;p=i-1+(m-q)/(r.top-q);break}if(m<=r.bottom){p=i;break}}return calm?Math.round(p):p};
 const mix=(a,b,t)=>a+(b-a)*t,cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),ease=t=>t*t*(3-2*t),st=(a,b,v)=>ease(cl((v-a)/(b-a)));
 let near=-1;const paint=p=>{const n=Math.round(p);if(n!==near){near=n;{const b=$('header nav'),k=b.children[n];b.scrollTo({left:k.offsetLeft-b.clientWidth/2+k.clientWidth/2,behavior:calm?'auto':'smooth'})}all('header a').forEach((a,k)=>k===n?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))}};
 const start=async()=>{
  const T=THREE,cv=$('#view'),small=innerWidth<=640,R=new T.WebGLRenderer({canvas:cv,antialias:true});
  R.setPixelRatio(Math.min(devicePixelRatio,small?1.6:1.75));R.outputEncoding=T.sRGBEncoding;R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.02;R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;
  /* files, with real progress */
- let got=0;const need=9778670,tick=n=>{got+=n;$('#wait').textContent=`Opening the lab… ${Math.min(99,Math.round(got/need*100))}%`};
+ let got=0;const need=8619779,tick=n=>{got+=n;$('#wait').textContent=`Opening the lab… ${Math.min(99,Math.round(got/need*100))}%`};
  const file=async u=>{const q=await fetch(u);if(!q.ok)throw Error(u);const rd=q.body.getReader(),a=[];for(;;){const{done,value}=await rd.read();if(done)break;a.push(value);tick(value.length)}return new Blob(a)};
  const tex=async(u,srgb)=>{const b=await file(u),im=new Image;im.src=URL.createObjectURL(new Blob([b],{type:u.endsWith('webp')?'image/webp':'image/jpeg'}));await im.decode();const t=new T.Texture(im);t.flipY=false;t.encoding=srgb?T.sRGBEncoding:T.LinearEncoding;t.anisotropy=4;t.needsUpdate=true;return t};
  const glb=async u=>{const q=atob(JSON.parse(await(await file(u)).text()).glb),n=new Uint8Array(q.length);for(let i=0;i<q.length;i++)n[i]=q.charCodeAt(i);const b=n.buffer;return new Promise((y,n)=>new T.GLTFLoader().parse(b,'',y,n))};
- const [room,her,W0,W1,F0,F1,P0,P1,oak,tb,tbn,tl,tln,ts,tg,thh]=await Promise.all([glb('room.json'),glb('avatar2.json'),tex('wall-day.jpg'),tex('wall-night.jpg'),tex('floor-day.jpg'),tex('floor-night.jpg'),tex('things-day.jpg'),tex('things-night.jpg'),tex('oak.jpg'),tex('av-body.jpg',1),tex('av-body-n.jpg'),tex('av-look.jpg',1),tex('av-look-n.jpg'),tex('av-shoes.jpg',1),tex('av-glasses.jpg',1),tex('av-hair.webp',1)]);
+ const [room,her,W0,W1,F0,F1,P0,P1,oak,tb,tbn,tl,tln,ts,tg,thh]=await Promise.all([glb('room2.json'),glb('avatar2.json'),tex('wall-day.jpg'),tex('wall-night.jpg'),tex('floor-day.jpg'),tex('floor-night.jpg'),tex('things2-day.jpg'),tex('things2-night.jpg'),tex('oak.jpg'),tex('av-body.jpg',1),tex('av-body-n.jpg'),tex('av-look.jpg',1),tex('av-look-n.jpg'),tex('av-shoes.jpg',1),tex('av-glasses.jpg',1),tex('av-hair.webp',1)]);
  oak.wrapS=oak.wrapT=T.RepeatWrapping;oak.anisotropy=8;
  const sc=new T.Scene(),world=new T.Group();sc.add(world);sc.background=new T.Color('#2a2320');
  const cam=new T.PerspectiveCamera(32,1,.1,60),U={n:{value:0},lin:{value:0}};
@@ -338,7 +364,7 @@ const start=async()=>{
  const beamM=glowM(0xffe6b8,.13),beamC=new T.Mesh(new T.CylinderGeometry(.16,.85,3.7,44,1,true),beamM);beamC.position.y=1.87;stage.add(beamC);const spotM=glowM(0xffe2ac,.32),spotF=new T.Mesh(new T.CircleGeometry(.86,48),spotM);spotF.rotation.x=-Math.PI/2;spotF.position.y=.015;stage.add(spotF);
  const hp=new T.Points(new T.BufferGeometry(),new T.PointsMaterial({size:.012,vertexColors:true,transparent:true,toneMapped:false}));hp.geometry.setAttribute('position',cg.attributes.position);hp.geometry.setAttribute('color',cg.attributes.color);hp.scale.setScalar(.46);holoG.add(hp);const rg_=addTo(holoG,new T.TorusGeometry(.27,.006,8,60),glowM(0xff8a60,.95),0,-.29,0);rg_.rotation.x=Math.PI/2;const cone_=addTo(holoG,new T.CylinderGeometry(.33,.25,.5,40,1,true),glowM(0xffb48a,.09),0,-.04,0);holoG.position.set(.86,1.36,.16);
  const folk=[['#5b7fb5','#c98a5e'],['#d8432f','#8a5a3b'],['#2f6f73','#e0b088'],['#8a5a3b','#6e4630'],['#1d2939','#c98a5e'],['#c98f2e','#a56f48']].map(([a,b],i)=>{const o=new T.Sprite(new T.SpriteMaterial({map:canvas(160,160,x=>{dot(x,80,80,78,'#fffaf0');x.beginPath();x.arc(80,80,70,0,7);x.clip();x.fillStyle=['#ecd3b4','#f2c79a','#d9e4e0'][i%3];x.fillRect(0,0,160,160);bust(x,80,66,1.7,a,b)}),transparent:true,depthWrite:false,toneMapped:false}));netG.add(o);return o}),FP=[[.62,1.86],[1.12,1.62],[.7,1.3],[1.22,1.14],[.66,.8],[1.62,1.42]],LK=[[0,1],[1,2],[2,3],[0,2],[2,4],[3,4],[1,5],[3,5]],lp=new Float32Array((LK.length+3)*6),lg=new T.BufferGeometry();lg.setAttribute('position',new T.BufferAttribute(lp,3));const ln=new T.LineSegments(lg,new T.LineBasicMaterial({color:0xd8432f,transparent:true,toneMapped:false}));ln.frustumCulled=false;netG.add(ln);
- const btns=all('#acts button'),mark=()=>btns.forEach((b,i)=>b.setAttribute('aria-pressed',i===act)),play=(i,hold)=>{act=i;actT=hold;for(const k of['drink','photo','left','talk','wave'])if(k===ACT[i][0])A[k].time=0;mark()};btns.forEach((b,i)=>b.onclick=()=>{play(i,16);if(innerWidth<=640){const y=document.querySelector('#s4 .card').getBoundingClientRect().top-innerHeight*.47;if(y<-20)scrollTo({top:scrollY+y,behavior:calm?'auto':'smooth'})}});mark();const kk=[0,0,0,0,0],h1=new T.Vector3(),h2=new T.Vector3();
+ const btns=all('#acts button'),mark=()=>btns.forEach((b,i)=>b.setAttribute('aria-pressed',i===act)),play=(i,hold)=>{act=i;actT=hold;for(const k of['drink','photo','left','talk','wave'])if(k===ACT[i][0])A[k].time=0;mark()};btns.forEach((b,i)=>b.onclick=()=>{play(i,16);});mark();const kk=[0,0,0,0,0],h1=new T.Vector3(),h2=new T.Vector3();
  const acts=(on,s,dt,pos,yaw)=>{if(on&&!calm){if(!actT)actT=8;actT-=dt;if(actT<=0)play((act+1)%5,8)}for(let i=0;i<5;i++)kk[i]=calm?+(on&&i===act):cl(kk[i]+(on&&i===act?1:-1)*dt*2.6);const e=kk.map(ease),sc_=(o,v)=>{o.visible=v>.01;o.scale.setScalar(Math.max(.001,v))};stage.position.set(pos.x,0,pos.z);
   sc_(holoG,e[0]);hp.rotation.y=s*.7;holoG.position.y=1.36+Math.sin(s*1.4)*.025;
   const W_=(n,v)=>bones[n].getWorldPosition(v);sc_(mug,e[1]);if(mug.visible){W_('RightHandThumb3',h1);W_('RightHandMiddle2',h2);mug.position.lerpVectors(h1,h2,.5);mug.position.y+=.012;const t=st(1.38,1.52,mug.position.y);mug.rotation.set(-t*.75,yaw+.2,0,'YXZ')}
@@ -346,18 +372,37 @@ const start=async()=>{
   sc_(shotC,e[3]);if(shotC.visible){W_('RightHandMiddle1',h1);W_('LeftHandMiddle1',h2);shotC.position.lerpVectors(h1,h2,.5);shotC.position.x+=Math.sin(yaw)*.045;shotC.position.z+=Math.cos(yaw)*.045;shotC.rotation.set(0,yaw,0);const f=calm?0:Math.pow(Math.max(0,1-((s*.42)%1)*7),2);flash.scale.setScalar(.02+f*1.5);flash.material.opacity=f}
   netG.visible=e[4]>.01;if(netG.visible){folk.forEach((o,i)=>{const q=ease(cl(e[4]*1.9-i*.15));o.position.set(FP[i][0]*q+Math.sin(s*.8+i*2)*.025,1.2+(FP[i][1]-1.2)*q+Math.cos(s*.9+i)*.025,.12);o.scale.setScalar(.3*q+.001)});let n=0;const seg=(a,b)=>{lp.set([a.x,a.y,a.z-.02,b.x,b.y,b.z-.02],n);n+=6};LK.forEach(([a,b])=>seg(folk[a].position,folk[b].position));h1.set(.12,1.3,.05);[0,2,4].forEach(i=>seg(h1,folk[i].position));lg.attributes.position.needsUpdate=true;ln.material.opacity=e[4]*.8}
   reel.forEach((q,i)=>{const v=on&&Math.min(act,2)!==i?.5:1,l=q.o.material.uniforms.l.value;l.x+=(v-l.x)*(calm?1:Math.min(1,dt*4));l.y=l.x})};
- const icons=(p,s)=>{const v=st(3.55,3.95,p)*(1-st(4.1,4.5,p));rise.forEach((o,i)=>{const u=calm?(i+.5)/rise.length:(s*.16+i/rise.length)%1;o.visible=v>.01;o.material.opacity=v*Math.min(1,u*7)*(1-Math.pow(u,3));o.position.set(24.93-u*.95+Math.sin(u*7+i*2.3)*.13,1.62+u*1.75,-1.2-u*1.1+Math.cos(i*1.9)*.1);o.scale.setScalar((.085+.05*((i*7)%5)/5)*Math.min(1,u*6+.2))});if(v>.01||Math.abs(p-4)<.95)reels(s)};
+ /* vlog screen on the wall: short drawn scenes; tapping it opens her YouTube channel */
+ const vc=document.createElement('canvas');vc.width=700;vc.height=420;const vx=vc.getContext('2d'),vt=new T.CanvasTexture(vc);vt.minFilter=T.LinearFilter;vt.generateMipmaps=false;const vlog=flat(vt,vt,1.05,.63,25.58,2.2,-3.921);
+ const hills=(x,s,y,a,f,c,v)=>{x.fillStyle=c;x.beginPath();x.moveTo(0,420);for(let i=0;i<=700;i+=14)x.lineTo(i,y+Math.sin((i+s*v)*f)*a+Math.sin((i+s*v)*f*2.3+1)*a*.4);x.lineTo(700,420);x.fill()},disc_=(x,a,b,r_,c)=>{x.fillStyle=c;x.beginPath();x.arc(a,b,r_,0,7);x.fill()},box_=(x,a,b,c_,d_,r_,c)=>{x.fillStyle=c;rr(x,a,b,c_,d_,r_);x.fill()};
+ const CLIPS=[['On the road',(x,s)=>{const g=x.createLinearGradient(0,0,0,420);g.addColorStop(0,'#f2a56b');g.addColorStop(1,'#f8dcae');x.fillStyle=g;x.fillRect(0,0,700,420);disc_(x,500,170,46,'#fff3d6');hills(x,s,235,34,.009,'#c9836a',14);hills(x,s,285,26,.013,'#7d5a63',34);hills(x,s,335,18,.02,'#33425e',80);x.fillStyle='#17191e';for(let i=0;i<4;i++){const X=((i*230-s*190)%920+920)%920-110;x.fillRect(X,120,9,300);x.fillRect(X-28,140,66,6)}}],
+  ['Coffee break',(x,s)=>{x.fillStyle='#ecd3b4';x.fillRect(0,0,700,420);box_(x,0,300,700,120,0,'#8a5a3b');box_(x,60,50,170,190,8,'#fff4dc');box_(x,72,62,68,166,2,'#a9c4d6');box_(x,150,62,68,166,2,'#a9c4d6');x.strokeStyle='#d8432f';x.lineWidth=20;x.beginPath();x.arc(462,255,36,-1.4,1.4);x.stroke();box_(x,310,200,150,128,26,'#d8432f');x.fillStyle='#3a2114';x.beginPath();x.ellipse(385,204,66,11,0,0,7);x.fill();x.strokeStyle='#ffffffc0';x.lineWidth=9;x.lineCap='round';for(let k=0;k<3;k++){x.beginPath();for(let i=0;i<=14;i++){const y=180-i*8,X=345+k*40+Math.sin(i*.55-s*2.4+k)*9;i?x.lineTo(X,y):x.moveTo(X,y)}x.stroke()}}],
+  ['A day in the lab',(x,s)=>{x.fillStyle='#26334c';x.fillRect(0,0,700,420);box_(x,0,330,700,90,0,'#b98a5a');box_(x,170,80,300,200,10,'#17191e');box_(x,182,92,276,176,4,'#0f1523');box_(x,300,280,40,50,0,'#17191e');for(let i=0;i<7;i++){const n=(i+Math.floor(s*2.2))%7;x.fillStyle=['#ecd3b4','#d8432f','#8fb2c4'][n%3];x.fillRect(200+(n%3)*18,108+i*22,(70+n*19)*(i===6?(s*2.2)%1:1),9)}const y=Math.sin(s*2)*6;box_(x,520,268+y,110,56,22,'#f4f1ec');box_(x,532,280+y,86,30,12,'#17191e');disc_(x,90,150,44,'#ffe6b8');x.strokeStyle='#ffe6b8';x.lineWidth=8;x.beginPath();x.moveTo(90,190);x.lineTo(90,330);x.stroke()}]];
+ const vlogs=s=>{const x=vx,q=calm?.2:(s/6)%3,n=Math.floor(q),f=q%1;x.setTransform(1,0,0,1,0,0);x.clearRect(0,0,700,420);x.save();const z=1.02+f*.05;x.translate(350,210);x.scale(z,z);x.translate(-350,-210);CLIPS[n][1](x,s);x.restore();const g=x.createLinearGradient(0,250,0,420);g.addColorStop(0,'#17191e00');g.addColorStop(1,'#17191ee8');x.fillStyle=g;x.fillRect(0,250,700,170);label(x,CLIPS[n][0],34,364,'700 40px');x.fillStyle='#ffffff60';x.fillRect(34,388,632,7);x.fillStyle='#ff4a35';x.fillRect(34,388,632*f,7);box_(x,28,26,226,58,29,'#d8432f');x.fillStyle='#fff';x.beginPath();x.moveTo(54,41);x.lineTo(54,69);x.lineTo(78,55);x.fill();label(x,'My vlogs',92,68,'700 33px');if(!calm&&f<.07){x.fillStyle=`rgba(23,25,30,${1-f/.07})`;x.fillRect(0,0,700,420)}vt.needsUpdate=true};vlogs(0);
+ const icons=(p,s)=>{const v=st(3.55,3.95,p)*(1-st(4.1,4.5,p));rise.forEach((o,i)=>{const u=calm?(i+.5)/rise.length:(s*.16+i/rise.length)%1;o.visible=v>.01;o.material.opacity=v*Math.min(1,u*7)*(1-Math.pow(u,3));o.position.set(24.93-u*.95+Math.sin(u*7+i*2.3)*.13,1.62+u*1.75,-1.2-u*1.1+Math.cos(i*1.9)*.1);o.scale.setScalar((.085+.05*((i*7)%5)/5)*Math.min(1,u*6+.2))});if(v>.01||Math.abs(p-4)<.95){reels(s);vlogs(s)}};
 
  /* route through the lab, one stretch per section */
  const P=(x,y)=>new T.Vector3(x,0,-y),ways=[[P(.7,1),P(2.6,.8),P(4.65,1.9)],[P(4.65,1.9),P(6,1.05),P(8.5,.95),P(10.85,1.65)],[P(10.85,1.65),P(11.5,.7),P(12.75,.15),P(14.3,.6),P(15.98,1.95)],[P(15.98,1.95),P(17,1.1),P(19.8,.9),P(21.3,1.1),P(22.1,1.75)],[P(22.1,1.75),P(23,.7),P(25,.05),P(27,.6),P(28.2,1.5),P(28.55,2.6),P(29.6,2.33)]].map(w=>new T.CatmullRomCurve3(w,false,'centripetal'));
  const len=ways.map(w=>w.getLength()),cum=[0];len.forEach(l=>cum.push(cum[cum.length-1]+l));const dist=p=>{const i=Math.min(4,Math.floor(p));return cum[i]+len[i]*ease(cl((p-i-.08)/.84))},spot=d=>{let i=0;while(i<4&&d>cum[i+1])i++;const t=cl((d-cum[i])/len[i]);return[ways[i].getPointAt(t),ways[i].getTangentAt(t)]};
  const FACE=[.12,.35,.3,.62,.5,0],CLIP=['idle','left','left','idle','talk','sit'],V=[[1.1,3.0],[6.0,4.95],[11.78,4.4],[17.25,4.35],[23.2,4.5],[29.75,3.15]];
  let w=0,h=0,cur=where(),d=dist(cur),vel=0,dir=1,yaw=FACE[Math.round(cur)],t0=0,spin=0,sv=0,down=null,mx=0,my=0,sx=0,sy=0,waveT=calm?0:5.4,shown=0,wt=1,vrk=0,lastV=0;
- const size=()=>{w=innerWidth;h=innerHeight;R.setSize(w,h,false);const q=small?.4:.5;mirror.setSize(Math.round(w*q),Math.round(h*q));R.getDrawingBufferSize(fu.res.value);cam.aspect=w/h};size();addEventListener('resize',size);
- cv.onpointerdown=e=>{down=e.clientX};addEventListener('pointermove',e=>{mx=e.clientX/w*2-1;my=e.clientY/h*2-1;if(down!==null){sv=-(e.clientX-down)*.0016;down=e.clientX;spin+=sv}});for(const n of['pointerup','pointercancel'])addEventListener(n,()=>{down=null});
- const ray=new T.Raycaster();cv.onclick=e=>{if(Math.abs(sv)>.002)return;ray.setFromCamera({x:e.clientX/w*2-1,y:1-e.clientY/h*2},cam);const q=me.position,b=new T.Box3(new T.Vector3(q.x-.35,0,q.z-.35),new T.Vector3(q.x+.35,1.8,q.z+.35));if(ray.ray.intersectsBox(b)&&Math.round(cur)===5)say();else if(ray.ray.intersectsBox(b))waveT=calm?0:5.4;else if(ray.intersectObject(scr).length){const n=(pick+1)%det.length;det[n].open=true}};
- /* last page: her speech bubble */
- const bub=$('#bub'),bubT=$('#bub span'),s5c=$('#s5 .card'),SAY=['That’s my lab! Thanks for walking through it with me.','Working on VR, 3D vision or language models? Write to me.','You can also find me on Instagram and YouTube.'];let sayN=0;const say=()=>{sayN=(sayN+1)%SAY.length;bubT.textContent=SAY[sayN]};bub.onclick=say;bubT.textContent=SAY[0];
+ const size=()=>{w=innerWidth;h=w<=640?cv.clientHeight:innerHeight;R.setSize(w,h,false);const q=small?.4:.5;mirror.setSize(Math.round(w*q),Math.round(h*q));R.getDrawingBufferSize(fu.res.value);cam.aspect=w/h};size();addEventListener('resize',size);
+ cv.onpointerdown=e=>{down=e.clientX};addEventListener('pointermove',e=>{mx=e.clientX/w*2-1;my=e.clientY/innerHeight*2-1;if(down!==null){sv=-(e.clientX-down)*.0016;down=e.clientX;spin+=sv}});for(const n of['pointerup','pointercancel'])addEventListener(n,()=>{down=null});
+ const ray=new T.Raycaster();cv.onclick=e=>{if(Math.abs(sv)>.002)return;ray.setFromCamera({x:e.clientX/w*2-1,y:1-(e.clientY-cv.getBoundingClientRect().top)/h*2},cam);const q=me.position,b=new T.Box3(new T.Vector3(q.x-.35,0,q.z-.35),new T.Vector3(q.x+.35,1.8,q.z+.35));if(ray.ray.intersectsBox(b)&&Math.round(cur)===5)say();else if(ray.ray.intersectsBox(b))waveT=calm?0:5.4;else if(ray.intersectObject(vlog).length&&Math.abs(cur-4)<.4)window.open('https://www.youtube.com/@moodBuffer','_blank','noopener');else if(ray.intersectObject(scr).length){const n=(pick+1)%det.length;det[n].open=true}};
+ /* her speech bubble: what she says at each stop. Edit the words here */
+ const LINES=[
+  ['Hi, I’m Moitrayee! Come in, I’ll show you around.','Scroll down and I’ll walk with you.','I work on VR, 3D vision and language models.'],
+  ['Watch a flat lecture turn into a VR classroom.','Ask in your own language, get the answer in it too.','Watch the edge. This fall can be prevented.'],
+  ['Most frames go. The chair stays!','Chayan means “selection” in Hindi.','No training needed. It just picks the useful frames.'],
+  ['From Kharagpur to Guwahati, one frame at a time.','The newest one is CHAYAN, going to VISAPP 2027!'],
+  ['This is what keeps me busy in the lab.','Coffee first. Then everything else.','Can everyone at the back hear me?','Hold still… got it!','Hello! Let’s connect.'],
+  ['That’s my lab! Thanks for walking through it with me.','Working on VR, 3D vision or language models? Write to me.','You can also find me on Instagram and YouTube.']];
+ const bub=$('#bub'),bubT=$('#bub span'),bubH=$('#bub small'),s5c=$('#s5 .card'),said=[0,0,0,0,0,0];let stop_=-1,line_=-1,bw=0,bh=0,bo=0;
+ const lineOf=n=>n===1?pick:n===4?act:said[n],say=()=>{const n=stop_;if(n===1)det[(pick+1)%det.length].open=true;else if(n===4)play((act+1)%5,16);else{said[n]=(said[n]+1)%LINES[n].length;if(n===0)waveT=calm?0:5.4}};bub.onclick=say;
+ const talkB=(n,p,s,pos,wk,seat,nar)=>{const ok=Math.abs(cum[n]-d)<.25&&Math.abs(p-n)<.3&&wk<.35&&(n!==5||seat>.8);bo=calm?+ok:cl(bo+(ok?.09:-.16));if(ok&&(n!==stop_||lineOf(n)!==line_)){stop_=n;line_=lineOf(n);bubT.textContent=LINES[n][line_];bubH.textContent=n===1?'Tap for the next project':n===4?'Tap for the next one':'Tap me for more';bub.dataset.side=n&&(nar||n<5)?'up':'right';bub.dataset.n=n;bw=bub.offsetWidth;bh=bub.offsetHeight;if(!calm)bubT.animate([{opacity:0,transform:'translateY(7px)'},{opacity:1,transform:'none'}],{duration:300,easing:'ease-out'})}
+  bub.style.opacity=bo;bub.style.visibility=bo>.02?'visible':'hidden';if(bo<=.02||stop_<0)return;if(nar){bub.style.transform='none';bub.dataset.side='cap';v1.set(pos.x,1,pos.z).project(cam);bub.style.setProperty('--tx',Math.round(cl((v1.x*.5+.5)*w,16,w-16))+'px');return}const m=stop_,side=bub.dataset.side==='right',sit=m===5;
+  v1.set(pos.x+(side?.25:0),sit?(side?1.27:1.52):side?(nar?1.42:1.5):1.8,pos.z).project(cam);const hx=(v1.x*.5+.5)*w,hy=(.5-v1.y*.5)*h;let X,Y;if(side){X=Math.min(hx,w-bw-12);Y=hy-bh*.5}else{let top=hy-14;if(m>0&&m<4){v2.set(pos.x+.6,[0,3.03,3.08,2.72][m],scr.position.z).project(cam);top=Math.min(top,(.5-v2.y*.5)*h-8)}const lo=nar?12:blocks[m].getBoundingClientRect().right+14;X=cl(hx-46,lo,w-bw-12);Y=Math.max(nar?72:78,top-bh);bub.style.setProperty('--tx',cl(hx-X,20,bw-20)+'px');bub.style.setProperty('--st',Math.max(0,hy-14-Y-bh)+'px')}
+  bub.style.transform=`translate(${Math.round(X)}px,${Math.round(Y)}px)`};
  const wgt={idle:1,left:0,walk:0,wave:0,sit:0,talk:0,drink:0,photo:0},qa=new T.Quaternion(),qb=new T.Quaternion(),qc=new T.Quaternion(),hB=new T.Quaternion(),hW=new T.Quaternion(),skyC=new T.Color(),skyD=new T.Color('#dfe7ea'),skyN=new T.Color('#10182f'),v1=new T.Vector3(),v2=new T.Vector3(),up=new T.Vector3(0,1,0),rt=new T.Vector3(1,0,0);
  const frame=now=>{const dt=Math.min(.05,(now-(t0||now))/1000);t0=now;const p0=where();cur=calm?p0:Math.abs(p0-cur)<.0004?p0:cur+(p0-cur)*(1-Math.exp(-dt*5.5));const p=cur,s=calm?1:now/1000,nar=w<=640;paint(p);
   const nt=st(4.15,4.8,p);U.n.value=nt;sc.background=skyC.copy(skyD).lerp(skyN,nt);
@@ -378,18 +423,18 @@ const start=async()=>{
   const e=nt>.5?eN:eD;for(const m of mats){m.envMap=e;m.envMapIntensity=nt>.5?mix(1,2.3,nt*2-1):mix(1.3,1,nt*2)}sun.intensity=mix(1.55,.12,nt);sun.color.setRGB(1,mix(.86,.72,nt),mix(.68,.5,nt));lamp.intensity=nt*2.6;shM.opacity=mix(.34,.1,nt);sun.position.set(pos.x+2.1,5.6,pos.z+3.1);sun.target.position.set(pos.x,.8,pos.z);blob.position.set(pos.x,.01,pos.z);blob.material.opacity=1-seat*.6;
   icons(p,s);acts(onAct,s,dt,pos,yaw);
   /* camera */
-  if(down===null){sv*=.92;spin+=sv;spin*=.97}spin=cl(spin,-.3,.3);sx+=(mx-sx)*.05;sy+=(my-sy)*.05;const i=Math.min(4,Math.floor(p)),f=ease(p-i),cx=mix(V[i][0],V[i+1][0],f),fov=nar?40:32,vh=nar?mix([4.05,6.7,5.7,6.5,5.9,4.9][i],[4.05,6.7,5.7,6.5,5.9,4.9][i+1],f):(mix(V[i][1],V[i+1][1],f)+Math.sin(f*Math.PI)*.25)*Math.max(1,1.6/cam.aspect),D=vh/2/Math.tan(fov*Math.PI/360),hero=1-st(0,.7,p),ty=nar?mix(.75,1.93,hero):vh*.5-.62,az=spin+sx*.045+mix([.05,.03,-.1,-.08,-.04,.1][i],[.05,.03,-.1,-.08,-.04,.1][i+1],f),nx=nar?[.7,5.9,11.7,17.35,22.95,29.6]:0,X=nar?mix(nx[i],nx[i+1],f):cx;
-  cam.fov=fov;cam.position.set(X+Math.sin(az)*D,mix(1.5,ty,nar?1:.35)+sy*-.06,-1.9+Math.cos(az)*D);cam.lookAt(X,ty,-1.9);const lift=nar&&p>4.5?Math.max(0,h*.6-s5c.getBoundingClientRect().top):0;cam.setViewOffset(w,h,nar?0:-w*.2,lift,w,h);
+  if(down===null){sv*=.92;spin+=sv;spin*=.97}spin=cl(spin,-.3,.3);sx+=(mx-sx)*.05;sy+=(my-sy)*.05;const i=Math.min(4,Math.floor(p)),f=ease(p-i),cx=mix(V[i][0],V[i+1][0],f),fov=nar?40:32,PV=[2.42,3.12,3.12,3.0,2.95,2.3],vh=nar?mix(PV[i],PV[i+1],f)*Math.max(1,1.3/cam.aspect):(mix(V[i][1],V[i+1][1],f)+Math.sin(f*Math.PI)*.25)*Math.max(1,1.6/cam.aspect),D=vh/2/Math.tan(fov*Math.PI/360),hero=1-st(0,.7,p),PT=[1.06,1.52,1.52,1.5,1.4,1.06],ty=nar?mix(PT[i],PT[i+1],f):vh*.5-.62,az=spin+sx*.045+mix([.05,.03,-.1,-.08,-.04,.1][i],[.05,.03,-.1,-.08,-.04,.1][i+1],f),nx=nar?[.75,6.0,11.75,17.35,23.5,29.65]:0,X=nar?mix(nx[i],nx[i+1],f):cx;
+  cam.fov=fov;cam.position.set(X+Math.sin(az)*D,mix(1.5,ty,nar?1:.35)+sy*-.06,-1.9+Math.cos(az)*D);cam.lookAt(X,ty,-1.9);cam.setViewOffset(w,h,nar?0:-w*.2,0,w,h);
   /* chair scan on its screen, then the floor reflection, then the picture */
   if(p>.15&&p<2.2){if(wt<1){const z=SCR.indexOf(su.a.value);if(z>=0)PLAY[z](s)}PLAY[shown%3](s)}if(p>.8&&p<3){scanG.rotation.y=s*.35;R.setRenderTarget(scanT);R.outputEncoding=T.LinearEncoding;pubs(s);onto(scanT,scanS,scanC,pubL);R.outputEncoding=T.sRGBEncoding}
   floor.visible=sh.visible=sw.visible=blob.visible=false;world.scale.y=-1;const se=R.shadowMap.autoUpdate;R.shadowMap.autoUpdate=false;R.outputEncoding=T.sRGBEncoding;mirror.texture.encoding=T.sRGBEncoding;R.setRenderTarget(mirror);R.render(sc,cam);R.setRenderTarget(null);world.scale.y=1;R.shadowMap.autoUpdate=se;floor.visible=sh.visible=sw.visible=blob.visible=true;
   R.render(sc,cam);
-  const bo=st(4.8,4.98,p)*st(.7,1,seat);bub.style.opacity=bo;bub.style.visibility=bo>.02?'visible':'hidden';if(bo>.02){v1.set(pos.x+(nar?0:.24),nar?1.52:1.27,pos.z);v1.project(cam);const x=Math.round((v1.x*.5+.5)*w),y=Math.round((.5-v1.y*.5)*h);bub.style.transform=nar?`translate(${x}px,${y}px) translate(-50%,-100%)`:`translate(${x}px,${y}px) translate(0,-50%)`}
+  talkB(near_,p,s,pos,wk,seat,nar);
   if(!ready){ready=1;cv.classList.add('on');$('#wait').remove()}
   requestAnimationFrame(frame)};let ready=0;
  requestAnimationFrame(frame);
 };
-start().catch(e=>{console.warn('3D view unavailable',e);$('#wait').textContent='The 3D lab could not open on this device. Everything else works.'});
+start().catch(e=>{document.documentElement.classList.add('no3d');console.warn('3D view unavailable',e);$('#wait').textContent='The 3D lab could not open on this device. Everything else works.'});
 
 }
 </script>
