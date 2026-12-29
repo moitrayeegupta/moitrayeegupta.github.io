@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://moitrayeegupta.github.io/sitemap.xml
