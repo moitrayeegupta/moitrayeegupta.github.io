@@ -1,0 +1,529 @@
+{
+ "grow": [
+  {
+   "id": "beauty",
+   "t": "Beauty & grooming",
+   "goal": "Consistent skincare, hair care and polished personal style",
+   "how": "Monthly routine consistency",
+   "from": "",
+   "due": "2027-12-31",
+   "s": 0,
+   "n": "",
+   "o": 0,
+   "au": [],
+   "hb": [
+    {
+     "t": "AM skincare and SPF",
+     "area": "health",
+     "w": 7,
+     "like": "am skin|morning skin|spf|sunscreen"
+    },
+    {
+     "t": "PM skincare",
+     "area": "health",
+     "w": 7,
+     "like": "pm skin|night skin|evening skin"
+    }
+   ],
+   "at": 1798655537941
+  },
+  {
+   "id": "fitness",
+   "t": "Fitness",
+   "goal": "Build strength, stamina and a sustainable exercise habit",
+   "how": "Workouts completed; strength/stamina milestones",
+   "from": "",
+   "due": "2027-12-31",
+   "s": 0,
+   "n": "",
+   "o": 1,
+   "au": [
+    "sleep"
+   ],
+   "hb": [
+    {
+     "t": "Good sleep",
+     "area": "health",
+     "w": 7,
+     "like": "sleep"
+    },
+    {
+     "t": "Movement",
+     "area": "mind",
+     "w": 7,
+     "like": "walk|movement|steps"
+    },
+    {
+     "t": "Workout",
+     "area": "health",
+     "w": 3,
+     "like": "workout|gym|exercise"
+    },
+    {
+     "t": "Balanced meals",
+     "area": "health",
+     "w": 7,
+     "like": "clean food|balanced|meal|healthy eating"
+    },
+    {
+     "t": "Water",
+     "area": "health",
+     "w": 7,
+     "like": "water"
+    }
+   ],
+   "at": 1798655537941
+  },
+  {
+   "id": "research",
+   "t": "Intelligence & research",
+   "goal": "Make meaningful research progress and strengthen AI skills",
+   "how": "Milestones, submissions, projects and learning hours",
+   "from": "",
+   "due": "2027-12-31",
+   "s": 0,
+   "n": "",
+   "o": 2,
+   "au": [
+    "focus",
+    "papers"
+   ],
+   "hb": [
+    {
+     "t": "Focused research",
+     "area": "research",
+     "w": 5,
+     "like": "research"
+    },
+    {
+     "t": "Reading",
+     "area": "mind",
+     "w": 7,
+     "like": "reading|read "
+    }
+   ],
+   "at": 1798655537941
+  },
+  {
+   "id": "communication",
+   "t": "Communication",
+   "goal": "Speak English more confidently and present clearly",
+   "how": "Speaking practice and presentations",
+   "from": "",
+   "due": "2027-12-31",
+   "s": 0,
+   "n": "",
+   "o": 3,
+   "au": [],
+   "hb": [
+    {
+     "t": "English practice",
+     "area": "research",
+     "w": 7,
+     "like": "english|speaking"
+    }
+   ],
+   "at": 1798655537941
+  },
+  {
+   "id": "brand",
+   "t": "Personal brand",
+   "goal": "Publish consistently without compromising research privacy",
+   "how": "Posts/videos published and consistency",
+   "from": "",
+   "due": "2027-12-31",
+   "s": 0,
+   "n": "",
+   "o": 4,
+   "au": [
+    "posts"
+   ],
+   "hb": [],
+   "at": 1798655537941
+  },
+  {
+   "id": "finances",
+   "t": "Finances",
+   "goal": "Improve savings discipline and track spending",
+   "how": "Monthly savings and budget reviews",
+   "from": "",
+   "due": "2027-12-31",
+   "s": 0,
+   "n": "",
+   "o": 5,
+   "au": [
+    "money"
+   ],
+   "hb": [
+    {
+     "t": "Spending check",
+     "area": "mind",
+     "w": 7,
+     "like": "spending|expense|money"
+    }
+   ],
+   "at": 1798655537941
+  },
+  {
+   "id": "inner",
+   "t": "Inner growth",
+   "goal": "Build stronger boundaries and emotional resilience",
+   "how": "Weekly reflections and actions",
+   "from": "",
+   "due": "2027-12-31",
+   "s": 0,
+   "n": "",
+   "o": 6,
+   "au": [
+    "journal"
+   ],
+   "hb": [],
+   "at": 1798655537941
+  }
+ ],
+ "rhythm": [
+  {
+   "id": "step01",
+   "h": "07:30",
+   "t": "Water, curtains open, no phone",
+   "p": "Morning",
+   "a": 0,
+   "n": "",
+   "must": "",
+   "at": 1798656958595,
+   "b": 0
+  },
+  {
+   "id": "step02",
+   "h": "07:00",
+   "t": "Water, curtains open, no phone",
+   "p": "Morning",
+   "a": 1,
+   "n": "",
+   "must": "",
+   "at": 1798656958595,
+   "b": 1
+  },
+  {
+   "id": "step03",
+   "h": "06:30",
+   "t": "Water, curtains open, no phone",
+   "p": "Morning",
+   "a": 2,
+   "n": "",
+   "must": "",
+   "at": 1798656958595,
+   "b": 2
+  },
+  {
+   "id": "step04",
+   "h": "06:00",
+   "t": "Water, curtains open, no phone",
+   "p": "Morning",
+   "a": 3,
+   "n": "",
+   "must": "",
+   "at": 1798656958595
+  },
+  {
+   "id": "step05",
+   "h": "07:40",
+   "t": "10 minutes of movement",
+   "p": "Morning",
+   "a": 0,
+   "n": "",
+   "must": "",
+   "at": 1798656958595,
+   "b": 0
+  },
+  {
+   "id": "step06",
+   "h": "07:10",
+   "t": "10 minutes of movement",
+   "p": "Morning",
+   "a": 1,
+   "n": "",
+   "must": "",
+   "at": 1798656958595,
+   "b": 1
+  },
+  {
+   "id": "step07",
+   "h": "06:40",
+   "t": "Walk, yoga or strength exercise",
+   "p": "Morning",
+   "a": 2,
+   "n": "If you feel hungry, have a banana or a few nuts first.",
+   "must": "",
+   "at": 1798656958595,
+   "b": 2
+  },
+  {
+   "id": "step08",
+   "h": "06:15",
+   "t": "Walk, yoga or strength exercise",
+   "p": "Morning",
+   "a": 3,
+   "n": "If you feel hungry, have a banana or a few nuts first.",
+   "must": "",
+   "at": 1798656958595
+  },
+  {
+   "id": "step09",
+   "h": "08:00",
+   "t": "Bath, skincare, sunscreen, and get dressed",
+   "p": "Morning",
+   "a": 0,
+   "n": "",
+   "must": "",
+   "at": 1798656958595,
+   "b": 0
+  },
+  {
+   "id": "step10",
+   "h": "07:30",
+   "t": "Bath, skincare, sunscreen, and get dressed",
+   "p": "Morning",
+   "a": 1,
+   "n": "",
+   "must": "",
+   "at": 1798656958595,
+   "b": 1
+  },
+  {
+   "id": "step11",
+   "h": "07:10",
+   "t": "Bath, skincare, sunscreen, and get dressed",
+   "p": "Morning",
+   "a": 2,
+   "n": "",
+   "must": "",
+   "at": 1798656958595,
+   "b": 2
+  },
+  {
+   "id": "step12",
+   "h": "06:50",
+   "t": "Bath, skincare, sunscreen, and get dressed",
+   "p": "Morning",
+   "a": 3,
+   "n": "",
+   "must": "",
+   "at": 1798656958595
+  },
+  {
+   "id": "step13",
+   "h": "07:45",
+   "t": "Focused writing or reading, with a short break",
+   "p": "Morning",
+   "a": 2,
+   "n": "On two or three days, keep this time for yourself: your content, a course or a slow morning.",
+   "must": "",
+   "at": 1798656958595,
+   "b": 2
+  },
+  {
+   "id": "step14",
+   "h": "07:30",
+   "t": "Focused writing or reading, with a short break",
+   "p": "Morning",
+   "a": 3,
+   "n": "On two or three days, keep this time for yourself: your content, a course or a slow morning.",
+   "must": "",
+   "at": 1798656958595
+  },
+  {
+   "id": "step15",
+   "h": "08:45",
+   "t": "English practice, then choose my top three tasks",
+   "p": "Morning",
+   "a": 2,
+   "n": "",
+   "must": "",
+   "at": 1798656958595
+  },
+  {
+   "id": "step16",
+   "h": "09:00",
+   "t": "Breakfast",
+   "p": "Morning",
+   "a": 0,
+   "n": "Have your bag packed.",
+   "must": "",
+   "at": 1798656958595
+  },
+  {
+   "id": "step17",
+   "h": "09:30",
+   "t": "Leave for the lab",
+   "p": "Lab",
+   "a": 0,
+   "n": "",
+   "must": "",
+   "at": 1798656958595
+  },
+  {
+   "id": "step18",
+   "h": "09:40",
+   "t": "Hardest task first",
+   "p": "Lab",
+   "a": 0,
+   "n": "",
+   "must": "",
+   "at": 1798656958595
+  },
+  {
+   "id": "step19",
+   "h": "13:00",
+   "t": "Lunch, then a 10-minute walk",
+   "p": "Lab",
+   "a": 0,
+   "n": "",
+   "must": "",
+   "at": 1798656958595
+  },
+  {
+   "id": "step20",
+   "h": "14:00",
+   "t": "Experiments and meetings",
+   "p": "Lab",
+   "a": 0,
+   "n": "",
+   "must": "",
+   "at": 1798656958595
+  },
+  {
+   "id": "step21",
+   "h": "17:00",
+   "t": "Proper break: a snack and 20 minutes outside",
+   "p": "Lab",
+   "a": 0,
+   "n": "",
+   "must": "",
+   "at": 1798656958595
+  },
+  {
+   "id": "step22",
+   "h": "17:30",
+   "t": "Smaller tasks, emails and notes",
+   "p": "Lab",
+   "a": 0,
+   "n": "",
+   "must": "",
+   "at": 1798656958595
+  },
+  {
+   "id": "step23",
+   "h": "19:50",
+   "t": "Write down tomorrow's first task",
+   "p": "Lab",
+   "a": 0,
+   "n": "",
+   "must": "",
+   "at": 1798656958595
+  },
+  {
+   "id": "step24",
+   "h": "20:00",
+   "t": "Leave the lab",
+   "p": "Lab",
+   "a": 0,
+   "n": "One evening a week, leave by 6:30 for friends, a hobby or nothing at all.",
+   "must": "",
+   "at": 1798656958595
+  },
+  {
+   "id": "step25",
+   "h": "20:10",
+   "t": "Change, rest, or call home",
+   "p": "Evening",
+   "a": 0,
+   "n": "",
+   "must": "",
+   "at": 1798656958595
+  },
+  {
+   "id": "step26",
+   "h": "20:45",
+   "t": "Lay out tomorrow's clothes",
+   "p": "Evening",
+   "a": 0,
+   "n": "",
+   "must": "",
+   "at": 1798656958595
+  },
+  {
+   "id": "step27",
+   "h": "21:00",
+   "t": "Dinner",
+   "p": "Evening",
+   "a": 0,
+   "n": "",
+   "must": "1",
+   "at": 1798656958595
+  },
+  {
+   "id": "step28",
+   "h": "21:30",
+   "t": "Skincare and a short journal page",
+   "p": "Evening",
+   "a": 0,
+   "n": "",
+   "must": "",
+   "at": 1798656958595
+  },
+  {
+   "id": "step29",
+   "h": "22:00",
+   "t": "Phone away, then read a book",
+   "p": "Evening",
+   "a": 0,
+   "n": "",
+   "must": "",
+   "at": 1798656958595
+  },
+  {
+   "id": "me",
+   "lab": 6,
+   "at": 1798656958595,
+   "wk": [
+    {
+     "d": "2027-01-01",
+     "s": "23:15",
+     "w": "07:30"
+    },
+    {
+     "d": "2027-01-08",
+     "s": "23:00",
+     "w": "07:00"
+    },
+    {
+     "d": "2027-01-15",
+     "s": "22:45",
+     "w": "06:30"
+    },
+    {
+     "d": "2027-01-22",
+     "s": "22:30",
+     "w": "06:00"
+    }
+   ]
+  }
+ ],
+ "plans": [
+  {
+   "id": "morning",
+   "t": "Morning routine",
+   "s": 1,
+   "at": 1798656958595,
+   "n": "My times are in My day, at the top of this page.\n- No phone when I wake up\n- Wake at the same time on weekends\n- Start with water, movement, bath and breakfast. Focused work joins when I wake at 6:30\n- If a week feels hard, stay there one more week"
+  },
+  {
+   "id": "evening",
+   "t": "Evening routine",
+   "s": 1,
+   "at": 1798656958595,
+   "n": "My times are in My day, at the top of this page.\n- Phone away 30 minutes or more before sleep\n- Leave the lab by 6:30 one evening a week\n- When an experiment runs late, keep only dinner and my sleep time"
+  }
+ ]
+}
